@@ -1,0 +1,143 @@
+1.a and b two options 
+a having 7 rupees 
+b having 5 rupees
+after that 
+a given from b 2 rupees 
+b given 3 rupees from a 
+after that a provide 1 rupee to b 
+b provide 1 rupee to a.
+
+how much cost are they in total \
+how much rupees have in a 
+how much rupees have in b 
+
+solution:
+public class Main{
+    public static void main(String[]args){
+        int a = 7;
+        int b = 5;
+        
+        a+=2;
+        b-=2;
+        
+        a-=3;
+        b+=3;
+        
+        a-=1;
+        b+=1;
+        
+        a+=1;
+        b-=1;
+        
+        System.out.println("Final money");
+        System.out.println("A has: " + a + " rupees");
+        System.out.println("B has: " + b + " rupees");
+        System.out.println("Total money: " + (a + b) + " rupees");
+
+    }
+}
+
+OUTPUT:
+Final money
+A has: 6 rupees
+B has: 6 rupees
+Total money: 12 rupees
+
+=== Code Execution Successful ===
+
+                                                       -----------------------------------------------------------------------------
+
+
+2. raj having 2 child
+2 child is male child 
+then raj, first child having 3 kids 
+THAT 3 kids which is 2 female and 1 male 
+
+raj 2 child, having 1 kid 
+that kid is female.
+
+how mANY males and females in raj generation.
+
+public class RajFamily {
+    public static void main(String[] args) {
+        int raj = 1; 
+
+        
+        int sons = 2;             
+        int wives = 2;             
+
+        int rajGenMales = raj + sons;  
+        int rajGenFemales = wives;     
+
+        
+        int firstSonMales = 1;
+        int firstSonFemales = 2;
+        int secondSonMales = 0;
+        int secondSonFemales = 1;
+
+        int grandMales = firstSonMales + secondSonMales;
+        int grandFemales = firstSonFemales + secondSonFemales;
+
+        
+        System.out.println("Raj's Generation (Including Raj, Sons, and Wives):");
+        System.out.println("Males: " + rajGenMales);
+        System.out.println("Females: " + rajGenFemales);
+
+        System.out.println("Grandchildren Generation:");
+        System.out.println("Males: " + grandMales);
+        System.out.println("Females: " + grandFemales);
+
+        System.out.println("Total Family Count:");
+        System.out.println("Males: " + (rajGenMales + grandMales));
+        System.out.println("Females: " + (rajGenFemales + grandFemales));
+    }
+}
+OUTPUT:
+
+Raj's Generation (Including Raj, Sons, and Wives):
+Males: 3
+Females: 2
+Grandchildren Generation:
+Males: 1
+Females: 3
+Total Family Count:
+Males: 4
+Females: 5
+
+=== Code Execution Successful ===
+                                                          ----------------------------------------------------------------------------
+
+3.a completes works in 8hrs
+b completes the same works in 12hrs 
+if a and b joins together in  how much time takes to complete the work?
+
+public class Main {
+    public static void main(String[] args) {
+        double timeA = 8;   
+        double timeB = 12;  
+    
+        double workA = 1 / timeA;
+        double workB = 1 / timeB;
+
+        
+        double Together = workA + workB;
+
+        
+        double totalTime = 1 / Together;
+
+        
+        int hours = (int) totalTime;
+        int minutes = (int) ((totalTime - hours) * 60);
+
+        System.out.println("Time taken when A and B work together: " 
+                           + totalTime + " hours");
+        System.out.println("Which is approximately: " 
+                           + hours + " hours " + minutes + " minutes");
+    }
+}
+OUTPUT:
+Time taken when A and B work together: 4.800000000000001 hours
+Which is approximately: 4 hours 48 minutes
+
+=== Code Execution Successful ===
+ 
